@@ -17,7 +17,14 @@ from datetime import datetime
 import json
 
 app = Flask(__name__)
-CORS(app)  # Abilita CORS per WordPress
+
+CORS(app, resources={
+       r"/api/*": {
+           "origins": "*",  # Permetti tutti i domini
+           "methods": ["GET", "POST"],
+           "allow_headers": ["Content-Type"]
+       }
+   })
 
 # Configurazione
 UPLOAD_FOLDER = 'uploads'
