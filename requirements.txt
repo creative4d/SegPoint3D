@@ -1,8 +1,18 @@
+# Build tools (DEVONO essere primi!)
+setuptools>=65.0.0
+wheel>=0.38.0
+Cython>=0.29.0
+
+# Web framework
 Flask==3.0.0
 Flask-CORS==4.0.0
-numpy==1.24.3
-laspy==2.5.1
-open3d==0.18.0
-scikit-learn==1.3.2
 Werkzeug==3.0.1
 gunicorn==21.2.0
+
+# Point cloud processing
+numpy==1.24.3
+laspy==2.5.1
+scikit-learn==1.3.2
+
+# Open3D - usa versione pre-built per evitare compilazione
+open3d==0.17.0
